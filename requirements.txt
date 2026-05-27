@@ -1,0 +1,9 @@
+ultralytics
+fastapi
+uvicorn[standard]
+kagglehub
+python-multipart
+opencv-python
+matplotlib
+pandas
+scikit-learn

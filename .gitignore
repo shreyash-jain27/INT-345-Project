@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Model weights (Large files)
+*.pt
+model.pt
+yolov8n-cls.pt
+
+# Training outputs
+runs/
+
+# User uploads and temporary files
+static/uploads/*
+!static/uploads/.gitkeep
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project specific
+dataset_path.txt
